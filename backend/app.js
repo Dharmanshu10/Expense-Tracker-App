@@ -14,7 +14,7 @@ const port = process.env.PORT || 5000;
 
 const allowedOrigins = [
     "https://main.d1sj7cd70hlter.amplifyapp.com",
-    "https://expense-tracker-app-three-beryl.vercel.app",
+    "https://expense-tracker-app-inky-alpha.vercel.app/",
     "http://localhost:5173",
     "http://localhost:3000"
 ];
